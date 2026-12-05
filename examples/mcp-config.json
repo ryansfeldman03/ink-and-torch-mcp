@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ink-and-torch": {
+      "type": "http",
+      "url": "https://maps.rowhousesoftware.com/mcp"
+    }
+  }
+}
