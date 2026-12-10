@@ -37,7 +37,7 @@ In Claude: Settings, Connectors, Add custom connector, then paste the endpoint.
 
 ## What's free
 
-Dungeon, cave, tavern and forest maps are free. Pro adds ships, towers, villages, towns, sewers and more. See [maps.rowhousesoftware.com](https://maps.rowhousesoftware.com/?utm_source=github).
+Dungeon, cave, tavern and forest maps are free. Pro adds ships, towers, villages, towns, sewers and more. See [inkandtorch.com](https://inkandtorch.com/?utm_source=github).
 
 ## Try these
 
